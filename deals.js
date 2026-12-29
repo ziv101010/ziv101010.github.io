@@ -4,12 +4,12 @@
  * Only include affiliate URLs that already exist in Travelpayouts (tpk.lu). Never invent links.
  * Leave `price` empty / null if the price was not verified this session.
  *
- * Featured: Larnaca 11–14.2.2027, El Al direct, ₪1,030 for two incl. trolley each
- * (verified 22/12/2026 via Kiwi; flight link is a Kiwi booking link, not affiliate).
- * Affiliate shortlinks carried over from the previous Larnaca card.
+ * Featured: Bratislava 21–24.1.2027, Wizz direct, ₪1,285 for two incl. trolley each
+ * (verified 29/12/2026 via Kiwi; flight link is a Kiwi booking link, not affiliate).
+ * Seats extra. Baku flight was cheaper (₪1,240, 28–31/1) but visa is separate
+ * and arrival is 04:55, so Bratislava won on real total.
  */
 window.ESCAPE_MODE_DEALS = {
-  /* tools shown under "כלים שאני משתמש בהם" – omit any without a real affiliate URL */
   tools: [
     {
       id: "yesim",
@@ -28,45 +28,31 @@ window.ESCAPE_MODE_DEALS = {
   instagram: "https://www.instagram.com/escape.mode.go/",
   ctaLabel: "עוד דילים באינסטגרם · @escape.mode.go",
 
-  /* The currently promoted destination (first / featured). */
   active: {
-    id: "larnaca-february-2027",
-    flag: "🇨🇾",
+    id: "bratislava-january-2027",
+    flag: "🇸🇰",
     badge: "הדיל הפעיל",
-    title: "לרנקה · קפריסין",
-    meta: "אל על ישיר · חמישי 20:00 · חזרה ראשון 09:10 · יום חופש אחד",
-    price: "1,030 ₪ לזוג עם טרולי",
-    datesLabel: "11–14.2.2027",
-    image: "images/larnaca-card.jpg",
-    imageAlt: "טיילת לרנקה",
+    title: "ברטיסלבה · סלובקיה",
+    meta: "Wizz ישיר · חמישי 22:30 · חזרה ראשון 17:05 · יום חופש אחד · מושבים בתוספת",
+    price: "1,285 ₪ לזוג עם טרולי",
+    datesLabel: "21–24.1.2027",
+    image: "images/bratislava-card.jpg",
+    imageAlt: "טירת ברטיסלבה מעל הדנובה בחורף",
     links: [
       {
         id: "flight",
-        label: "✈️ טיסה מתל אביב · Kiwi, נבדק 22/12",
+        label: "✈️ טיסה מתל אביב · Kiwi, נבדק 29/12",
         className: "btn-flight",
-        url: "https://kiwi.com/u/4hg9k3k9ru"
-      },
-      {
-        id: "car",
-        label: "🚗 השכרת רכב בלרנקה",
-        className: "btn-car",
-        url: "https://localrent.tpk.lu/LOFhsXU6"
-      },
-      {
-        id: "tour",
-        label: "🚶 סיור בעיר העתיקה",
-        className: "btn-tour",
-        url: "https://wegotrip.tpk.lu/rvUvUHxw"
+        url: "https://kiwi.com/u/x6s4znfsvs"
       },
       {
         id: "esim",
-        label: "📶 eSIM לקפריסין · Yesim",
+        label: "📶 eSIM לחו״ל · Yesim",
         className: "btn-tool",
         url: "https://yesim.tpk.lu/jKSTo7V6"
       }
     ]
   },
 
-  /* Older / secondary deals kept on the page under the featured card. */
   more: []
 };
