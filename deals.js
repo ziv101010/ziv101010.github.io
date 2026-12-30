@@ -54,5 +54,63 @@ window.ESCAPE_MODE_DEALS = {
     ]
   },
 
-  more: []
+  more: [
+    {
+      id: "larnaca-pesach-2027",
+      flag: "🇨🇾",
+      badge: "פסח · יום חופש אחד",
+      title: "לרנקה · קפריסין",
+      meta: "Wizz ישיר · הלוך רביעי 16:25 · חזרה שבת 06:00 · חופש חמישי 29/4 · מושבים בתוספת",
+      price: "1,635 ₪ לזוג עם טרולי",
+      datesLabel: "28.4–1.5.2027",
+      image: "images/larnaca-pesach-card.jpg",
+      imageAlt: "טיילת לרנקה וים תיכון",
+      links: [
+        {
+          id: "flight",
+          label: "✈️ טיסה מתל אביב · Kiwi, נבדק 30/12",
+          className: "btn-flight",
+          url: "https://kiwi.com/u/hr53ywtgm5"
+        }
+      ]
+    },
+    {
+      id: "paphos-atzmaut-2027",
+      flag: "🇨🇾",
+      badge: "עצמאות · יום חופש אחד",
+      title: "פאפוס · קפריסין",
+      meta: "ישיר · הלוך רביעי 21:15 El Al · חזרה שבת 17:55 Israir · חופש חמישי 13/5 · מושבים בתוספת",
+      price: "1,971 ₪ לזוג עם טרולי",
+      datesLabel: "12–15.5.2027",
+      image: "images/paphos-atzmaut-card.jpg",
+      imageAlt: "נמל פאפוס והמצודה",
+      links: [
+        {
+          id: "flight",
+          label: "✈️ טיסה מתל אביב · Kiwi, נבדק 30/12",
+          className: "btn-flight",
+          url: "https://kiwi.com/u/9gmvy2mvjd"
+        }
+      ]
+    },
+    {
+      id: "thessaloniki-roshhashana-2027",
+      flag: "🇬🇷",
+      badge: "ראש השנה · יום חופש אחד",
+      title: "סלוניקי · יוון",
+      meta: "Wizz ישיר · הלוך שישי 08:00 · חזרה שני 14:15 · חופש שני 4/10 · מושבים בתוספת",
+      price: "2,296 ₪ לזוג עם טרולי",
+      datesLabel: "1–4.10.2027",
+      image: "images/thessaloniki-roshhashana-card.jpg",
+      imageAlt: "המגדל הלבן בסלוניקי",
+      links: [
+        {
+          id: "flight",
+          label: "✈️ טיסה מתל אביב · Kiwi, נבדק 30/12",
+          className: "btn-flight",
+          url: "https://kiwi.com/u/2jktr5nxgs"
+        }
+      ]
+    }
+  ]
 };
