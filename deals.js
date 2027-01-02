@@ -4,10 +4,11 @@
  * Only include affiliate URLs that already exist in Travelpayouts (tpk.lu). Never invent links.
  * Leave `price` empty / null if the price was not verified this session.
  *
- * Featured: Bratislava 21–24.1.2027, Wizz direct, ₪1,285 for two incl. trolley each
- * (verified 29/12/2026 via Kiwi; flight link is a Kiwi booking link, not affiliate).
- * Seats extra. Baku flight was cheaper (₪1,240, 28–31/1) but visa is separate
- * and arrival is 04:55, so Bratislava won on real total.
+ * Featured: Bratislava 21–24.1.2027, Wizz direct, ₪1,265 for two incl. trolley each
+ * (rechecked 2/1/2027 via Kiwi; flight link is a Kiwi booking link, not affiliate).
+ * Seats extra.
+ * Budapest weekend 25–27.2.2027, ₪1,510 for two incl. trolley each, zero vacation
+ * days (verified 2/1/2027 via Kiwi; Wizz out, El Al back, Kiwi combines airlines).
  */
 window.ESCAPE_MODE_DEALS = {
   tools: [
@@ -26,6 +27,7 @@ window.ESCAPE_MODE_DEALS = {
   ],
 
   instagram: "https://www.instagram.com/escape.mode.go/",
+
   ctaLabel: "עוד דילים באינסטגרם · @escape.mode.go",
 
   active: {
@@ -34,16 +36,16 @@ window.ESCAPE_MODE_DEALS = {
     badge: "הדיל הפעיל",
     title: "ברטיסלבה · סלובקיה",
     meta: "Wizz ישיר · חמישי 22:30 · חזרה ראשון 17:05 · יום חופש אחד · מושבים בתוספת",
-    price: "1,285 ₪ לזוג עם טרולי",
+    price: "1,265 ₪ לזוג עם טרולי",
     datesLabel: "21–24.1.2027",
     image: "images/bratislava-card.jpg",
     imageAlt: "טירת ברטיסלבה מעל הדנובה בחורף",
     links: [
       {
         id: "flight",
-        label: "✈️ טיסה מתל אביב · Kiwi, נבדק 29/12",
+        label: "✈️ טיסה מתל אביב · Kiwi, נבדק 2/1",
         className: "btn-flight",
-        url: "https://kiwi.com/u/x6s4znfsvs"
+        url: "https://kiwi.com/u/dxxdc67p9j"
       },
       {
         id: "esim",
@@ -55,6 +57,25 @@ window.ESCAPE_MODE_DEALS = {
   },
 
   more: [
+    {
+      id: "budapest-weekend-2027",
+      flag: "🇭🇺",
+      badge: "סופ״ש · אפס ימי חופש",
+      title: "בודפשט · הונגריה",
+      meta: "ישיר · הלוך חמישי 19:30 Wizz · חזרה שבת 20:35 אל על · אפס ימי חופש · מושבים בתוספת",
+      price: "1,510 ₪ לזוג עם טרולי",
+      datesLabel: "25–27.2.2027",
+      image: "images/budapest-card.jpg",
+      imageAlt: "בניין הפרלמנט בבודפשט והדנובה בחורף",
+      links: [
+        {
+          id: "flight",
+          label: "✈️ טיסה מתל אביב · Kiwi, נבדק 2/1",
+          className: "btn-flight",
+          url: "https://kiwi.com/u/8x2ydg2vdp"
+        }
+      ]
+    },
     {
       id: "larnaca-pesach-2027",
       flag: "🇨🇾",
